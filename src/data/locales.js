@@ -3,142 +3,194 @@ import { Database, Terminal, Briefcase } from 'lucide-react';
 export const translations = {
     en: {
         navbar: {
-            home: 'Home',
+            home: 'Overview',
             about: 'About',
             skills: 'Skills',
-            cases: 'Cases',
+            cases: 'Projects',
             experience: 'Experience',
             quotes: 'Daily Post',
             personal: 'Personal',
             contact: 'Contact',
-            hireMe: 'HIRE ME'
+            hireMe: 'Hire Me'
         },
         hero: {
-            hello: '// HELLO, I\'M',
-            role: 'Aspiring Data Analyst.',
-            description: 'I use data and systems thinking to solve real problems in education and online retail.',
-            viewWork: 'VIEW WORK',
-            downloadCv: 'DOWNLOAD CV'
+            badge: 'Fleet Performance & Data Analyst · Open to Opportunities',
+            hello: 'azahrul.cv / portfolio',
+            headline: 'Build clarity from messy operational data.',
+            role: 'Fleet Performance, Operations & BI Data Analyst',
+            description: 'Muhammad Azahrul Ramadhan — standardizing 550+ fleet records at PT Lestari Jaya Raya Logistics, modeling CPK efficiency, and shipping automated Python, SQL, and Power BI workflows.',
+            viewWork: 'Explore Projects',
+            downloadCv: 'Download CV',
+            metrics: [
+                { label: 'Fleet Vehicles Standardized', value: '550+' },
+                { label: 'Reporting Time Reduced', value: '80%' },
+                { label: 'Forecast Accuracy Lift', value: '+25%' },
+                { label: 'Telemetry Records Analyzed', value: '266K' }
+            ]
         },
         about: {
-            title: 'About Me.',
-            subtitle: 'Background, focus, and what I\'m working on.',
-            bio1: 'Recent Mathematics Education graduate (3.40 GPA) with a strong passion for data analytics and artificial intelligence.',
-            bio2: 'Brings over a year of hands-on experience from Kevin Book Store, developing data workflows and automation systems. Proven ability to build multi-channel sales dashboards (Power BI), implement demand forecasting, and automate data pipelines.',
-            bio3: 'I enjoy turning messy, real-world data into clear insights and simple tools that people actually use.',
+            kicker: 'Overview',
+            title: 'Turning operational noise into measurable decisions.',
+            subtitle: 'Background, analytical focus, and what I build day-to-day.',
+            bio1: 'Detail-oriented Data Analyst with 1+ year of hands-on experience across fleet operational analytics, e-commerce sales, and inventory management.',
+            bio2: 'Currently serving as Fleet Performance & Data Analyst at PT Lestari Jaya Raya Logistics — standardizing master data across 550+ commercial vehicles, modeling Cost Per Kilometer (CPK) and component lifespans, and building automated reporting pipelines.',
+            bio3: 'Mathematics Education graduate (Universitas Negeri Yogyakarta, GPA 3.40/4.00) focused on bridging raw spreadsheets, SQL warehouses, and executive BI dashboards.',
             details: [
                 {
-                    label: 'Background',
-                    value: 'B.Ed. in Mathematics Education (UNY)',
-                    icon: '🎓',
-                    desc: 'GPA: 3.40 / 4.00. Relevant Coursework: Data Analysis & Statistics, Educational Measurement.'
+                    label: 'Current Role',
+                    value: 'PT Lestari Jaya Raya Logistics',
+                    desc: 'Fleet Performance & Data Analyst (Jakarta · Feb 2026 – Present). Standardizing 550+ fleet assets, Python EDA, and CPK cost control.'
                 },
                 {
-                    label: 'Focus',
-                    value: 'Data Analytics & Marketing',
-                    icon: '🎯',
-                    desc: 'Digital Marketing Analytics, A/B Testing, Dashboard Design.'
+                    label: 'Education',
+                    value: 'B.Ed. Mathematics Education (UNY)',
+                    desc: 'GPA 3.40 / 4.00 (2021 – 2025). Grounded in statistical reasoning, data analysis, and research methodology. TOEIC 710.'
                 },
                 {
-                    label: 'Currently',
-                    value: 'Building Portfolio & Upskilling',
-                    icon: '🚀',
-                    desc: 'Preparing for full-time Data Analyst roles and expanding my ML toolkit.'
+                    label: 'Focus Area',
+                    value: 'BI, Fleet Ops & Data Engineering',
+                    desc: 'Python (Pandas, Seaborn), SQL (PostgreSQL, BigQuery), Power BI, Airflow, and automated reporting pipelines.'
                 }
             ]
         },
+        featured: {
+            kicker: 'Pinned Repositories',
+            title: 'Selected analytics & engineering work.',
+            subtitle: 'End-to-end pipelines, statistical EDA, and interactive data products.',
+            viewAll: 'View all projects'
+        },
         skills: {
-            title: 'Skills.',
-            subtitle: 'Data, tools, and domain knowledge.',
+            kicker: 'Technical Stack',
+            title: 'Tools built for reliable data workflows.',
+            subtitle: 'From raw ingestion and SQL warehousing to executive BI and automation.',
             items: [
                 {
-                    title: 'Technical Skills',
-                    // Icon handling needs care, we might just store keys or keep structure in component
+                    title: 'Programming & Analytics',
                     iconKey: 'Database',
                     items: [
-                        'Excel Power Query (Good)',
-                        'Power BI (Intermediate)',
-                        'Python (Pandas, Matplotlib — Intermediate)',
-                        'R (RStudio — Good)',
-                        'Data Cleaning & EDA',
+                        'Python (Pandas, NumPy)',
+                        'Matplotlib & Seaborn',
+                        'SQL (Analytical Queries)',
+                        'Exploratory Data Analysis',
+                        'Statistical & CPK Modeling'
                     ],
-                    desc: "Core stack for transforming raw data into actionable insights."
+                    desc: 'Core analytical stack for cleaning, testing hypotheses, and modeling operational cost.'
                 },
                 {
-                    title: 'Tools & Technologies',
+                    title: 'Data Pipelines & Warehouses',
+                    iconKey: 'Server',
+                    items: [
+                        'PostgreSQL',
+                        'MySQL',
+                        'Google BigQuery',
+                        'IBM DB2',
+                        'Apache Airflow',
+                        'Apache Kafka',
+                        'Excel Power Query'
+                    ],
+                    desc: 'Structured star/snowflake schemas and scheduled ETL pipelines for clean reporting.'
+                },
+                {
+                    title: 'BI & Advanced Spreadsheets',
+                    iconKey: 'BarChart3',
+                    items: [
+                        'Power BI',
+                        'Tableau',
+                        'Looker',
+                        'Recharts',
+                        'Dynamic Excel (XLOOKUP, OFFSET, HSTACK, VSTACK)'
+                    ],
+                    desc: 'Executive-ready dashboards and dynamic financial/inventory models built for operators.'
+                },
+                {
+                    title: 'Engineering & Collaboration',
                     iconKey: 'Terminal',
                     items: [
-                        'Digital Marketing Analytics',
-                        'A/B Testing',
-                        'Dashboard Design',
-                        'Jupyter Notebook',
-                        'VS Code',
-                        'Git & GitHub',
+                        'Git & GitHub Actions',
+                        'Docker',
+                        'Jupyter Notebooks',
+                        'Next.js & React',
+                        'TypeScript',
+                        'SOP & Process Documentation'
                     ],
-                    desc: "The daily drivers I use to build, analyze, and visualize."
-                },
-                {
-                    title: 'Soft Skills',
-                    iconKey: 'Briefcase',
-                    items: [
-                        'Critical Thinking',
-                        'Process Documentation',
-                        'Strategic Communication',
-                        'Business Analysis',
-                        'English (Professional)',
-                    ],
-                    desc: "Contextual knowledge connecting data to real-world business value."
-                },
+                    desc: 'Version-controlled workflows, CI-scheduled data refreshes, and clear documentation.'
+                }
             ]
         },
         experience: {
-            title: 'Experience.',
-            subtitle: 'My professional journey so far.',
+            kicker: 'Commit History',
+            title: 'Experience & Education.',
+            subtitle: 'Production analytics, e-commerce operations, and mathematical foundations.',
             list: [
                 {
                     id: 1,
-                    role: 'Business Development (Manager)',
-                    company: 'Kevin Book Store',
-                    period: 'Aug 2024 – Okt 2025',
-                    description: 'Developed automated data pipelines and inventory strategies necessary for business scalability.',
+                    badge: 'Current',
+                    role: 'Fleet Performance & Data Analyst',
+                    company: 'PT Lestari Jaya Raya Logistics',
+                    location: 'Jakarta, Indonesia',
+                    period: 'Feb 2026 – Present',
+                    description: 'Driving fleet master data standardization, cost-per-kilometer modeling, and automated operational reporting across 550+ commercial vehicles.',
                     tasks: [
-                        'Developed automated data pipelines for Shopee and TikTok order reports using Excel Power Query.',
-                        'Created a price floor calculator to maintain consistent margins across online channels.',
-                        'Designed and documented B2B & B2C SOPs with full audit readiness.',
-                        'Conducted demand forecasting and inventory analytics to optimize restock and supply chain planning.',
-                        'Key Achievement: Reduced daily reporting time by 80% through query-based automation.',
-                        'Key Achievement: Increased forecasting accuracy by 25%, preventing overstock during peak seasons.'
-                    ],
+                        'Spearheaded master data standardization across 550+ fleet vehicles and built automated reporting pipelines for operational visibility.',
+                        'Conducted Exploratory Data Analysis (EDA) in Python (Pandas, Seaborn) to correlate fleet operating costs with vehicle age and define asset profitability thresholds.',
+                        'Modeled component lifespan metrics and Cost Per Kilometer (CPK) to support targeted spare parts optimization and budget control.',
+                        'Coordinated operational maintenance initiatives, including tire standardization programs and routine body repair scheduling.'
+                    ]
                 },
                 {
                     id: 2,
+                    badge: 'E-Commerce',
+                    role: 'Co-Owner & Business Development',
+                    company: 'Kevin Book Store',
+                    location: 'Yogyakarta, Indonesia',
+                    period: 'Aug 2024 – Oct 2025',
+                    description: 'Led e-commerce expansion across Shopee and TikTok while engineering automated reporting and warehouse inventory tracking systems.',
+                    tasks: [
+                        'Led end-to-end launch and operations of e-commerce sales channels across Shopee and TikTok.',
+                        'Engineered an Excel Power Query reporting and warehouse inventory tracking system, reducing daily reporting time by 80%.',
+                        'Built demand forecasting and data-driven pricing workflows, improving restock accuracy by 25% during peak seasons.',
+                        'Designed B2B & B2C operational SOPs and oversaw daily customer service execution.'
+                    ]
+                },
+                {
+                    id: 3,
+                    badge: 'Education',
                     role: 'Bachelor of Mathematics Education',
                     company: 'Universitas Negeri Yogyakarta',
-                    period: 'Aug 2021 - Oct 2025',
-                    description: 'GPA: 3.40 / 4.00. Focus on analytical thinking and research methodology.',
+                    location: 'Yogyakarta, Indonesia',
+                    period: 'Aug 2021 – Aug 2025',
+                    description: 'GPA 3.40 / 4.00. Focused on statistical modeling, quantitative reasoning, and analytical problem solving.',
                     tasks: [
                         'Relevant Coursework: Data Analysis & Statistics, Research Methodology, Educational Measurement.',
-                        'Machine Learning Basics (self-study).',
-                    ],
-                },
+                        'Applied statistical foundations to real-world Python EDA, relational databases, and BI dashboard design.'
+                    ]
+                }
             ]
         },
+        certifications: {
+            kicker: 'Verified Credentials',
+            title: 'Certifications & Benchmarks.',
+            subtitle: 'Structured training across data engineering, SQL databases, Python, BI, and English proficiency.'
+        },
         contact: {
-            title: 'Get In Touch',
-            desc: 'If you’d like to talk about data, internships, or collaboration, feel free to reach out. I’m especially interested in roles that mix data, education, and e-commerce.',
-            available: 'AVAILABLE FOR OPPORTUNITIES',
-            infoTitle: 'Contact Information'
+            kicker: 'Collaborate',
+            title: 'Ready to ship reliable analytics together?',
+            desc: 'Open to full-time roles and collaborations in Data Analysis, Business Intelligence, Fleet/Operations Analytics, and Junior Data Engineering (Jakarta / Jabodetabek / Hybrid / Remote).',
+            available: 'Available for Opportunities',
+            infoTitle: 'Direct Channels'
         },
         casesPage: {
-            title: 'Explore our projects',
-            getInTouch: 'GET IN TOUCH',
+            kicker: 'Repositories',
+            title: 'Projects & Case Studies',
+            subtitle: 'Data pipelines, exploratory analyses, BI dashboards, and web applications.',
+            getInTouch: 'Get In Touch',
             allProjects: 'All Projects',
-            client: 'Client',
-            location: 'Location',
+            client: 'Context',
+            location: 'Region',
             techStack: 'Tech Stack',
             timeline: 'Timeline',
-            explore: 'EXPLORE',
-            visitSite: 'VISIT SITE',
+            explore: 'Read Case Study',
+            visitSite: 'Live Demo',
             categories: {
                 all: 'All Projects',
                 webApp: 'Web App',
@@ -147,6 +199,58 @@ export const translations = {
             }
         },
         projects: {
+            'asos-retail-analytics': {
+                title: 'End-to-End Retail Analytics — ASOS E-commerce',
+                client: 'RETAIL ANALYTICS',
+                location: 'GLOBAL',
+                desc: 'Built a PostgreSQL, Python, and Power BI analytics environment with star/snowflake schemas, RFM customer segmentation, pricing buckets, and inventory risk indicators.',
+                details: {
+                    header: 'ASOS E-COMMERCE – END-TO-END RETAIL ANALYTICS DASHBOARD',
+                    subheader: 'DATA WAREHOUSING | POSTGRESQL · PYTHON · POWER BI',
+                    stats: [
+                        { title: 'Star & Snowflake Schema', desc: 'Modeled normalized fact and dimension tables (sales fact, inventory, product attributes, customer dimensions) in PostgreSQL for fast BI queries.' },
+                        { title: 'RFM Segmentation', desc: 'Engineered Recency, Frequency, and Monetary customer cohorts alongside pricing buckets to uncover high-value buyer behavior.' },
+                        { title: 'Inventory Risk Signals', desc: 'Combined Revenue, Profit, Margin, and Inventory Health KPIs into one executive Power BI workspace for replenishment decisions.' }
+                    ],
+                    overview: {
+                        title: 'Unifying sales, margin, and inventory health in one warehouse',
+                        content: 'An end-to-end retail Business Intelligence solution combining Python data cleaning, PostgreSQL dimensional modeling, and interactive Power BI dashboards. Designed to give commercial teams clear visibility into Revenue, Profit, Margin, RFM customer tiers, and slow-moving inventory exposure.'
+                    },
+                    meta: {
+                        projectType: 'BI & DATA WAREHOUSING',
+                        services: ['DATA MODELING', 'SQL WAREHOUSE', 'POWER BI DASHBOARD', 'RFM SEGMENTATION']
+                    },
+                    context: {
+                        title: 'Moving from flat CSV exports to scalable dimensional reporting',
+                        content: 'Raw e-commerce exports mix order lines, customer histories, and SKU attributes into wide, redundant tables that break down during margin and stock-risk analysis. Structuring the dataset into a clean relational model enables accurate cross-filtering and repeatable KPI calculation.',
+                        role: 'Designed the PostgreSQL schema, built Python preprocessing scripts, authored DAX measures, and crafted the multi-page Power BI reporting layer.'
+                    },
+                    process: [
+                        {
+                            title: '1. Data Cleaning & Preparation (Python)',
+                            desc: 'Standardized SKU records, resolved missing pricing attributes, and derived margin and discount tier features before database loading.'
+                        },
+                        {
+                            title: '2. Dimensional Modeling (PostgreSQL)',
+                            desc: 'Architected star and snowflake tables separating sales facts, inventory snapshots, product attributes, and customer dimensions.'
+                        },
+                        {
+                            title: '3. Executive BI & RFM Scoring (Power BI)',
+                            desc: 'Implemented RFM customer segmentation, dynamic pricing buckets, and inventory risk flags for interactive commercial exploration.'
+                        }
+                    ],
+                    findings: [
+                        {
+                            title: 'Margin vs. Discount Sensitivity',
+                            desc: 'Bucketed pricing analysis revealed which product tiers retained healthy gross margin versus SKUs eroding profit under heavy discounting.'
+                        },
+                        {
+                            title: 'Actionable RFM Cohorts',
+                            desc: 'Segmented customers into clear retention tiers so marketing and merchandising teams can prioritize at-risk high-value buyers.'
+                        }
+                    ]
+                }
+            },
             'web-porto': {
                 title: 'Web Portfolio',
                 client: 'PERSONAL',
@@ -402,141 +506,194 @@ export const translations = {
     },
     id: {
         navbar: {
-            home: 'Beranda',
+            home: 'Ringkasan',
             about: 'Tentang',
             skills: 'Keahlian',
             cases: 'Proyek',
             experience: 'Pengalaman',
-            quotes: 'Postingan Harian',
+            quotes: 'Postingan',
             personal: 'Personal',
             contact: 'Kontak',
-            hireMe: 'REKRUT SAYA'
+            hireMe: 'Hubungi Saya'
         },
         hero: {
-            hello: '// HALO, SAYA',
-            role: 'Aspiring Data Analyst.',
-            description: 'Saya menggunakan data dan pemikiran sistematis untuk memecahkan masalah nyata dalam pendidikan dan ritel online.',
-            viewWork: 'LIHAT KARYA',
-            downloadCv: 'UNDUH CV'
+            badge: 'Fleet Performance & Data Analyst · Terbuka untuk Peluang',
+            hello: 'azahrul.cv / portofolio',
+            headline: 'Mengubah data operasional rumit menjadi keputusan nyata.',
+            role: 'Fleet Performance, Operations & BI Data Analyst',
+            description: 'Muhammad Azahrul Ramadhan — menstandardisasi data 550+ armada di PT Lestari Jaya Raya Logistics, memodelkan efisiensi CPK, dan membangun alur kerja otomatis dengan Python, SQL, dan Power BI.',
+            viewWork: 'Jelajahi Proyek',
+            downloadCv: 'Unduh CV',
+            metrics: [
+                { label: 'Unit Armada Terstandardisasi', value: '550+' },
+                { label: 'Efisiensi Waktu Laporan', value: '80%' },
+                { label: 'Peningkatan Akurasi Stok', value: '+25%' },
+                { label: 'Rekaman Telemetri Dianalisis', value: '266K' }
+            ]
         },
         about: {
-            title: 'Tentang Saya.',
-            subtitle: 'Latar belakang, fokus, dan apa yang sedang saya kerjakan.',
-            bio1: 'Lulusan Pendidikan Matematika (IPK 3.40) dengan minat kuat pada analisis data dan kecerdasan buatan.',
-            bio2: 'Membawa pengalaman lebih dari satu tahun dari Kevin Book Store, mengembangkan alur kerja data dan sistem otomasi. Terbukti mampu membangun dasbor penjualan multi-saluran (Power BI), menerapkan peramalan permintaan, dan mengotomatisasi pipa data.',
-            bio3: 'Saya senang mengubah data dunia nyata yang berantakan menjadi wawasan yang jelas dan alat sederhana yang benar-benar digunakan orang.',
+            kicker: 'Ringkasan',
+            title: 'Menyederhanakan data operasional menjadi insight terukur.',
+            subtitle: 'Latar belakang, fokus analitik, dan sistem yang saya bangun sehari-hari.',
+            bio1: 'Data Analyst dengan pengalaman lebih dari 1 tahun di analitik operasional armada, penjualan e-commerce, dan manajemen inventaris.',
+            bio2: 'Saat ini menjabat sebagai Fleet Performance & Data Analyst di PT Lestari Jaya Raya Logistics — memimpin standardisasi master data 550+ kendaraan komersial, pemodelan Cost Per Kilometer (CPK) & umur komponen, serta otomasi pipa pelaporan.',
+            bio3: 'Lulusan Pendidikan Matematika Universitas Negeri Yogyakarta (IPK 3.40/4.00) yang berfokus menghubungkan data mentah, SQL warehouse, dan dashboard BI eksekutif.',
             details: [
                 {
-                    label: 'Latar Belakang',
+                    label: 'Peran Saat Ini',
+                    value: 'PT Lestari Jaya Raya Logistics',
+                    desc: 'Fleet Performance & Data Analyst (Jakarta · Feb 2026 – Sekarang). Standardisasi 550+ aset armada, Python EDA, dan kontrol biaya CPK.'
+                },
+                {
+                    label: 'Pendidikan',
                     value: 'S.Pd. Pendidikan Matematika (UNY)',
-                    icon: '🎓',
-                    desc: 'IPK: 3.40 / 4.00. Mata Kuliah Relevan: Analisis Data & Statistika, Pengukuran Pendidikan.'
+                    desc: 'IPK 3.40 / 4.00 (2021 – 2025). Berbasis penalaran statistik, analisis data, dan metodologi riset. Skor TOEIC 710.'
                 },
                 {
-                    label: 'Fokus',
-                    value: 'Analisis Data & Pemasaran',
-                    icon: '🎯',
-                    desc: 'Analisis Pemasaran Digital, A/B Testing, Desain Dasbor.'
-                },
-                {
-                    label: 'Saat Ini',
-                    value: 'Membangun Portofolio & Belajar',
-                    icon: '🚀',
-                    desc: 'Mempersiapkan peran Data Analyst purna waktu dan memperluas perangkat ML saya.'
+                    label: 'Fokus Utama',
+                    value: 'BI, Operasional Armada & Data Eng',
+                    desc: 'Python (Pandas, Seaborn), SQL (PostgreSQL, BigQuery), Power BI, Airflow, dan pipa pelaporan otomatis.'
                 }
             ]
         },
+        featured: {
+            kicker: 'Repositori Unggulan',
+            title: 'Karya analitik & rekayasa data pilihan.',
+            subtitle: 'Pipa data end-to-end, EDA statistik, dan aplikasi data interaktif.',
+            viewAll: 'Lihat semua proyek'
+        },
         skills: {
-            title: 'Keahlian.',
-            subtitle: 'Data, alat, dan pengetahuan domain.',
+            kicker: 'Stack Teknis',
+            title: 'Perangkat untuk alur kerja data yang andal.',
+            subtitle: 'Dari pengambilan data mentah dan SQL warehouse hingga dashboard BI eksekutif.',
             items: [
                 {
-                    title: 'Keahlian Teknis',
+                    title: 'Pemrograman & Analitik',
                     iconKey: 'Database',
                     items: [
-                        'Excel Power Query (Bagus)',
-                        'Power BI (Menengah)',
-                        'Python (Pandas, Matplotlib — Menengah)',
-                        'R (RStudio — Bagus)',
-                        'Pembersihan Data & EDA',
+                        'Python (Pandas, NumPy)',
+                        'Matplotlib & Seaborn',
+                        'SQL (Query Analitik)',
+                        'Exploratory Data Analysis',
+                        'Pemodelan Statistik & CPK'
                     ],
-                    desc: "Tumpukan inti untuk mengubah data mentah menjadi wawasan yang dapat ditindaklanjuti."
+                    desc: 'Stack inti untuk pembersihan data, uji hipotesis, dan pemodelan biaya operasional.'
                 },
                 {
-                    title: 'Alat & Teknologi',
+                    title: 'Pipa Data & Database',
+                    iconKey: 'Server',
+                    items: [
+                        'PostgreSQL',
+                        'MySQL',
+                        'Google BigQuery',
+                        'IBM DB2',
+                        'Apache Airflow',
+                        'Apache Kafka',
+                        'Excel Power Query'
+                    ],
+                    desc: 'Skema star/snowflake terstruktur dan pipa ETL terjadwal untuk pelaporan akurat.'
+                },
+                {
+                    title: 'BI & Spreadsheet Lanjutan',
+                    iconKey: 'BarChart3',
+                    items: [
+                        'Power BI',
+                        'Tableau',
+                        'Looker',
+                        'Recharts',
+                        'Excel Dinamis (XLOOKUP, OFFSET, HSTACK, VSTACK)'
+                    ],
+                    desc: 'Dashboard siap eksekutif dan model finansial/inventaris yang praktis di lapangan.'
+                },
+                {
+                    title: 'Rekayasa & Kolaborasi',
                     iconKey: 'Terminal',
                     items: [
-                        'Analisis Pemasaran Digital',
-                        'A/B Testing',
-                        'Desain Dasbor',
-                        'Jupyter Notebook',
-                        'VS Code',
-                        'Git & GitHub',
+                        'Git & GitHub Actions',
+                        'Docker',
+                        'Jupyter Notebooks',
+                        'Next.js & React',
+                        'TypeScript',
+                        'Dokumentasi SOP & Proses'
                     ],
-                    desc: "Alat harian yang saya gunakan untuk membangun, menganalisis, dan memvisualisasikan."
-                },
-                {
-                    title: 'Soft Skills',
-                    iconKey: 'Briefcase',
-                    items: [
-                        'Berpikir Kritis',
-                        'Dokumentasi Proses',
-                        'Komunikasi Strategis',
-                        'Analisis Bisnis',
-                        'Bahasa Inggris (Profesional)',
-                    ],
-                    desc: "Pengetahuan kontekstual menghubungkan data dengan nilai bisnis dunia nyata."
-                },
+                    desc: 'Alur kerja berbasis kontrol versi, pembaruan data otomatis CI, dan dokumentasi rapi.'
+                }
             ]
         },
         experience: {
-            title: 'Pengalaman.',
-            subtitle: 'Perjalanan profesional saya sejauh ini.',
+            kicker: 'Riwayat Perjalanan',
+            title: 'Pengalaman & Pendidikan.',
+            subtitle: 'Analitik produksi, operasional e-commerce, dan fondasi matematika.',
             list: [
                 {
                     id: 1,
-                    role: 'Pengembangan Bisnis (Manajer)',
-                    company: 'Kevin Book Store',
-                    period: 'Agu 2024 – Okt 2025',
-                    description: 'Mengembangkan pipa data otomatis dan strategi inventaris yang diperlukan untuk skalabilitas bisnis.',
+                    badge: 'Saat Ini',
+                    role: 'Fleet Performance & Data Analyst',
+                    company: 'PT Lestari Jaya Raya Logistics',
+                    location: 'Jakarta, Indonesia',
+                    period: 'Feb 2026 – Sekarang',
+                    description: 'Memimpin standardisasi master data armada, pemodelan Cost Per Kilometer (CPK), dan pelaporan otomatis untuk 550+ kendaraan komersial.',
                     tasks: [
-                        'Mengembangkan pipa data otomatis untuk laporan pesanan Shopee dan TikTok menggunakan Excel Power Query.',
-                        'Membuat kalkulator harga dasar untuk menjaga margin konsisten di seluruh saluran online.',
-                        'Merancang dan mendokumentasikan SOP B2B & B2C dengan kesiapan audit penuh.',
-                        'Melakukan peramalan permintaan dan analisis inventaris untuk mengoptimalkan perencanaan stok ulang dan rantai pasokan.',
-                        'Pencapaian Utama: Mengurangi waktu pelaporan harian sebesar 80% melalui otomatisasi berbasis kueri.',
-                        'Pencapaian Utama: Meningkatkan akurasi peramalan sebesar 25%, mencegah kelebihan stok selama musim puncak.'
-                    ],
+                        'Memimpin standardisasi master data 550+ kendaraan armada dan membangun pipa pelaporan otomatis untuk visibilitas operasional.',
+                        'Melakukan Exploratory Data Analysis (EDA) dengan Python (Pandas, Seaborn) untuk memetakan korelasi biaya operasional terhadap usia kendaraan dan batas profitabilitas aset.',
+                        'Memodelkan umur komponen dan Cost Per Kilometer (CPK) untuk mendukung optimasi suku cadang serta kontrol anggaran.',
+                        'Mengkoordinasikan program pemeliharaan operasional termasuk standardisasi ban dan penjadwalan perbaikan bodi rutin.'
+                    ]
                 },
                 {
                     id: 2,
+                    badge: 'E-Commerce',
+                    role: 'Co-Owner & Business Development',
+                    company: 'Kevin Book Store',
+                    location: 'Yogyakarta, Indonesia',
+                    period: 'Agu 2024 – Okt 2025',
+                    description: 'Memimpin peluncuran kanal e-commerce Shopee dan TikTok sekaligus merancang sistem pelaporan otomatis dan pelacakan inventaris gudang.',
+                    tasks: [
+                        'Memimpin peluncuran dan operasional harian kanal penjualan e-commerce di Shopee dan TikTok.',
+                        'Merancang sistem pelaporan otomatis dan pelacakan stok gudang berbasis Excel Power Query, memangkas waktu pelaporan harian hingga 80%.',
+                        'Membangun model peramalan permintaan dan strategi harga berbasis data, meningkatkan akurasi restok 25% saat musim puncak.',
+                        'Menyusun SOP operasional B2B & B2C serta mengelola layanan pelanggan harian.'
+                    ]
+                },
+                {
+                    id: 3,
+                    badge: 'Pendidikan',
                     role: 'Sarjana Pendidikan Matematika',
                     company: 'Universitas Negeri Yogyakarta',
-                    period: 'Agu 2021 - Okt 2025',
-                    description: 'IPK: 3.40 / 4.00. Fokus pada berpikir analitis dan metodologi penelitian.',
+                    location: 'Yogyakarta, Indonesia',
+                    period: 'Agu 2021 – Agu 2025',
+                    description: 'IPK 3.40 / 4.00. Fokus pada pemodelan statistik, penalaran kuantitatif, dan pemecahan masalah analitis.',
                     tasks: [
                         'Mata Kuliah Relevan: Analisis Data & Statistika, Metodologi Penelitian, Pengukuran Pendidikan.',
-                        'Dasar Pembelajaran Mesin (belajar mandiri).',
-                    ],
-                },
+                        'Menerapkan fondasi statistika ke proyek Python EDA, basis data relasional, dan perancangan dashboard BI.'
+                    ]
+                }
             ]
         },
+        certifications: {
+            kicker: 'Kredensial Terverifikasi',
+            title: 'Sertifikasi & Kompetensi.',
+            subtitle: 'Pelatihan terstruktur di bidang data engineering, database SQL, Python, BI, dan bahasa Inggris.'
+        },
         contact: {
-            title: 'Hubungi Saya',
-            desc: 'Jika Anda ingin berbicara tentang data, magang, atau kolaborasi, jangan ragu untuk menghubungi. Saya terutama tertarik pada peran yang menggabungkan data, pendidikan, dan e-commerce.',
-            available: 'TERSEDIA UNTUK PELUANG',
-            infoTitle: 'Informasi Kontak'
+            kicker: 'Kolaborasi',
+            title: 'Siap membangun sistem analitik yang andal bersama?',
+            desc: 'Terbuka untuk peluang penuh waktu dan kolaborasi di bidang Data Analysis, Business Intelligence, Fleet/Operations Analytics, serta Junior Data Engineering (Jakarta / Jabodetabek / Hybrid / Remote).',
+            available: 'Tersedia untuk Peluang Baru',
+            infoTitle: 'Kanal Langsung'
         },
         casesPage: {
-            title: 'Jelajahi Proyek Kami',
-            getInTouch: 'HUBUNGI KAMI',
+            kicker: 'Repositori',
+            title: 'Proyek & Studi Kasus',
+            subtitle: 'Pipa data, analisis eksploratif, dashboard BI, dan aplikasi web.',
+            getInTouch: 'Hubungi Saya',
             allProjects: 'Semua Proyek',
-            client: 'Klien',
-            location: 'Lokasi',
+            client: 'Konteks',
+            location: 'Wilayah',
             techStack: 'Teknologi',
-            timeline: 'Waktu',
-            explore: 'JELAJAHI',
-            visitSite: 'KUNJUNGI',
+            timeline: 'Periode',
+            explore: 'Baca Studi Kasus',
+            visitSite: 'Demo Langsung',
             categories: {
                 all: 'Semua Proyek',
                 webApp: 'Aplikasi Web',
@@ -545,6 +702,58 @@ export const translations = {
             }
         },
         projects: {
+            'asos-retail-analytics': {
+                title: 'Analitik Ritel End-to-End — ASOS E-commerce',
+                client: 'ANALITIK RITEL',
+                location: 'GLOBAL',
+                desc: 'Membangun ekosistem analitik PostgreSQL, Python, dan Power BI dengan skema star/snowflake, segmentasi pelanggan RFM, pricing buckets, dan indikator risiko inventaris.',
+                details: {
+                    header: 'ASOS E-COMMERCE – DASBOR ANALITIK RITEL END-TO-END',
+                    subheader: 'DATA WAREHOUSING | POSTGRESQL · PYTHON · POWER BI',
+                    stats: [
+                        { title: 'Skema Star & Snowflake', desc: 'Merancang tabel fakta dan dimensi ternormalisasi (sales fact, inventory, product attributes, customer dimensions) di PostgreSQL.' },
+                        { title: 'Segmentasi RFM', desc: 'Membangun kohort Recency, Frequency, dan Monetary beserta pricing buckets untuk memetakan pelanggan bernilai tinggi.' },
+                        { title: 'Indikator Risiko Stok', desc: 'Menggabungkan KPI Revenue, Profit, Margin, dan Inventory Health dalam satu dashboard Power BI untuk keputusan restok.' }
+                    ],
+                    overview: {
+                        title: 'Menyatukan metrik penjualan, margin, dan kesehatan stok dalam satu warehouse',
+                        content: 'Solusi Business Intelligence ritel menyeluruh yang menggabungkan pembersihan data Python, pemodelan dimensi PostgreSQL, dan dashboard interaktif Power BI untuk memantau Revenue, Profit, Margin, segmen RFM, serta risiko stok.'
+                    },
+                    meta: {
+                        projectType: 'BI & DATA WAREHOUSING',
+                        services: ['PEMODELAN DATA', 'SQL WAREHOUSE', 'DASHBOARD POWER BI', 'SEGMENTASI RFM']
+                    },
+                    context: {
+                        title: 'Beralih dari file CSV datar menuju pelaporan dimensional yang skalabel',
+                        content: 'Data ekspor e-commerce mentah sering menggabungkan transaksi, histori pelanggan, dan atribut SKU dalam satu tabel lebar yang sulit dianalisis. Pemodelan relasional memastikan perhitungan KPI margin dan risiko stok konsisten.',
+                        role: 'Merancang skema PostgreSQL, menulis skrip pra-pemrosesan Python, menyusun formula DAX, dan membangun antarmuka dashboard Power BI.'
+                    },
+                    process: [
+                        {
+                            title: '1. Pembersihan & Persiapan Data (Python)',
+                            desc: 'Menstandardisasi data SKU, melengkapi atribut harga yang hilang, dan menyiapkan fitur margin serta kelompok diskon.'
+                        },
+                        {
+                            title: '2. Pemodelan Dimensional (PostgreSQL)',
+                            desc: 'Membangun skema star dan snowflake yang memisahkan fakta penjualan, snapshot inventaris, atribut produk, dan dimensi pelanggan.'
+                        },
+                        {
+                            title: '3. BI Eksekutif & Skor RFM (Power BI)',
+                            desc: 'Menerapkan segmentasi pelanggan RFM, kelompok harga dinamis, dan penanda risiko inventaris.'
+                        }
+                    ],
+                    findings: [
+                        {
+                            title: 'Sensitivitas Margin terhadap Diskon',
+                            desc: 'Analisis kelompok harga memetakan lini produk dengan margin kuat dibanding SKU yang tergerus promo berlebihan.'
+                        },
+                        {
+                            title: 'Kohort RFM Siap Tindak',
+                            desc: 'Mengelompokkan pelanggan ke tier retensi yang jelas agar tim bisnis dapat memprioritaskan pelanggan bernilai tinggi.'
+                        }
+                    ]
+                }
+            },
             'web-porto': {
                 title: 'Web Portfolio',
                 client: 'PERSONAL',

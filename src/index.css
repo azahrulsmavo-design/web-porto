@@ -1,88 +1,108 @@
 @import "tailwindcss";
-
 @plugin "tailwindcss-animate";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-sans: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace;
 
-  /* Domino Colors */
-  --color-domino-blue: #1a56db;
-  --color-domino-dark-blue: #1e3a8a;
-  --color-domino-bg: #f9fafb;
-  --color-domino-text: #333333;
-  --color-domino-text-light: #4b5563;
-  --color-domino-text-dark: #1f2937;
+  /* GitHub Primer Dark Canvas & Ink Tokens */
+  --color-gh-canvas: #0d1117;
+  --color-gh-inset: #010409;
+  --color-gh-subtle: #161b22;
+  --color-gh-elevated: #21262d;
+  --color-gh-border: #30363d;
+  --color-gh-border-muted: #21262d;
 
-  /* Hybrid Retro Accents */
-  --color-accent-purple: #8b5cf6;
-  --color-accent-orange: #f97316;
+  --color-gh-fg: #f0f6fc;
+  --color-gh-muted: #8b949e;
+  --color-gh-faint: #6e7681;
+
+  /* Primary Brand Accent: Orange Cat */
+  --color-cat-orange: #f97316;
+  --color-cat-orange-light: #fb923c;
+  --color-cat-orange-deep: #ea580c;
+
+  /* GitHub Semantic Action Tokens */
+  --color-gh-green: #238636;
+  --color-gh-green-hover: #2ea043;
+  --color-gh-green-fg: #3fb950;
+  --color-gh-link: #58a6ff;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
+    color-scheme: dark;
   }
 
   body {
-    @apply bg-[var(--color-domino-bg)] text-[var(--color-domino-text)] font-sans antialiased transition-colors duration-300;
+    background-color: var(--color-gh-canvas);
+    color: var(--color-gh-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     line-height: 1.6;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-cat-orange);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
 @layer components {
-  .btn {
-    @apply px-6 py-2.5 rounded font-semibold cursor-pointer transition-all duration-300 border-none text-sm inline-flex items-center justify-center;
+  /* GitHub architectural hairline grid backdrop */
+  .gh-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(48, 54, 61, 0.28) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(48, 54, 61, 0.28) 1px, transparent 1px);
+    background-size: 64px 64px;
   }
 
-  .btn-primary {
-    @apply bg-[var(--color-domino-blue)] text-white hover:bg-[var(--color-domino-dark-blue)] shadow-md hover:shadow-lg hover:-translate-y-0.5 relative overflow-hidden;
+  /* GitHub Primer bordered surface card */
+  .gh-card {
+    @apply bg-[#161b22] border border-[#30363d] rounded-xl transition-colors duration-150;
   }
 
-  /* New Hybrid High-Tech Button Variant */
-  .btn-accent {
-    @apply bg-gradient-to-r from-[var(--color-accent-purple)] to-[var(--color-domino-blue)] text-white shadow-lg hover:shadow-purple-500/30 hover:-translate-y-0.5;
+  .gh-card-interactive {
+    @apply bg-[#161b22] border border-[#30363d] rounded-xl transition-colors duration-150 hover:border-[#8b949e]/70 hover:bg-[#1c2128];
   }
 
-  .btn-outline {
-    @apply bg-transparent border-2 border-[var(--color-domino-blue)] text-[var(--color-domino-blue)] hover:bg-[var(--color-domino-blue)] hover:text-white;
+  /* GitHub Primer tag/pill */
+  .gh-pill {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-[#21262d] text-[#c9d1d9] border border-[#30363d];
   }
 
-  .section-container {
-    @apply w-full px-5 py-10 md:px-16 md:py-16;
+  .gh-pill-orange {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-[#f97316]/10 text-[#fb923c] border border-[#f97316]/30;
   }
 
-  .section-title {
-    @apply text-center text-2xl md:text-4xl font-bold mb-8 md:mb-12 text-[var(--color-domino-text-dark)];
-  }
-
-  .section-subtitle {
-    @apply text-center text-base md:text-xl text-[var(--color-domino-text-light)] mb-8 md:mb-12 max-w-3xl mx-auto;
-  }
-
-  .card-domino {
-    @apply bg-white rounded-lg shadow-md hover:shadow-xl transition-all duration-300;
-  }
-
-  /* Retro Monitor Card Style */
-  .glass-monitor {
-    @apply bg-white border-2 border-slate-200 rounded-lg shadow-sm hover:shadow-xl hover:border-[var(--color-accent-purple)] transition-all duration-300 relative overflow-hidden;
-  }
-
-  .glass-monitor::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(90deg, var(--color-accent-purple), var(--color-domino-blue));
-    opacity: 0;
-    transition: opacity 0.3s;
-  }
-
-  .glass-monitor:hover::before {
-    opacity: 1;
+  /* Skip link for keyboard accessibility */
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-md focus:bg-[#f97316] focus:text-[#0d1117] focus:font-semibold;
   }
 }

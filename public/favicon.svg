@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0d1117"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#30363d" stroke-width="2"/>
+  <!-- Left Ear -->
+  <path d="M14 29L12 12L26 20Z" fill="#f97316"/>
+  <path d="M16.2 25.5L15 16L23 20.8Z" fill="#fed7aa"/>
+  <!-- Right Ear -->
+  <path d="M50 29L52 12L38 20Z" fill="#f97316"/>
+  <path d="M47.8 25.5L49 16L41 20.8Z" fill="#fed7aa"/>
+  <!-- Head -->
+  <ellipse cx="32" cy="36" rx="20" ry="17" fill="#f97316"/>
+  <!-- Cheeks / Muzzle -->
+  <ellipse cx="32" cy="42.5" rx="11.5" ry="7.5" fill="#ffedd5"/>
+  <!-- Tabby Forehead Stripes -->
+  <path d="M32 19.5V26.5" stroke="#c2410c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M25.5 21L27.5 26" stroke="#c2410c" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M38.5 21L36.5 26" stroke="#c2410c" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Side Tabby Stripes -->
+  <path d="M13.5 34.5H18.5" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M14.5 39H18.5" stroke="#c2410c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M50.5 34.5H45.5" stroke="#c2410c" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M49.5 39H45.5" stroke="#c2410c" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <circle cx="24.5" cy="34" r="3.4" fill="#0d1117"/>
+  <circle cx="39.5" cy="34" r="3.4" fill="#0d1117"/>
+  <circle cx="25.6" cy="32.8" r="1.2" fill="#f0f6fc"/>
+  <circle cx="40.6" cy="32.8" r="1.2" fill="#f0f6fc"/>
+  <!-- Nose -->
+  <path d="M29.5 39.2H34.5L32 42.2Z" fill="#ea580c"/>
+  <!-- Mouth -->
+  <path d="M32 42.2C32 44.3 29.8 45.2 28.2 44.1" stroke="#9a3412" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M32 42.2C32 44.3 34.2 45.2 35.8 44.1" stroke="#9a3412" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

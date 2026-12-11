@@ -1,99 +1,123 @@
 import React from 'react';
-import { motion } from 'framer-motion';
-import ScrambleText from './ScrambleText';
+import { MapPin, Building2, GraduationCap, Award, FileText } from 'lucide-react';
+import { OrangeCatMark } from './OrangeCatIcon';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/locales';
 
 const About = () => {
-    const { language } = useLanguage();
-    const t = translations[language].about;
+  const { language } = useLanguage();
+  const t = translations[language].about;
 
-    return (
-        <section id="about" className="w-full px-5 md:px-6 lg:px-16 py-8 lg:py-24 bg-white text-slate-900">
+  return (
+    <section
+      id="about"
+      className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 border-b border-[#21262d]"
+    >
+      <div className="grid lg:grid-cols-12 gap-8">
+        {/* Left GitHub Timeline Rail */}
+        <div className="hidden lg:flex lg:col-span-1 flex-col items-center">
+          <div className="size-9 rounded-full bg-[#161b22] border border-[#30363d] flex items-center justify-center">
+            <OrangeCatMark className="size-6" />
+          </div>
+          <div className="w-px flex-1 bg-[#30363d] mt-3" aria-hidden="true" />
+        </div>
 
-            {/* 1. HEADER: Full Width - Top */}
-            <div className="mb-12 md:mb-20 overflow-hidden">
-                <motion.h2
-                    initial={{ opacity: 0, y: 50 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: false }}
-                    transition={{ duration: 0.6, ease: "easeOut" }}
-                    className="text-3xl md:text-8xl font-bold text-slate-900 mb-4 md:mb-6 tracking-tight text-left"
-                >
-                    {t.title}
-                </motion.h2>
-                <div className="text-xl md:text-3xl text-slate-400 font-light text-left">
-                    <ScrambleText text={t.subtitle} delay={0.2} speed="fast" />
+        <div className="lg:col-span-11">
+          <div className="mb-10">
+            <p className="text-xs font-mono font-semibold text-[#fb923c] uppercase mb-2">
+              {t.kicker}
+            </p>
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#f0f6fc] mb-2">
+              {t.title}
+            </h2>
+            <p className="text-sm sm:text-base text-[#8b949e] max-w-2xl">
+              {t.subtitle}
+            </p>
+          </div>
+
+          {/* GitHub Profile + README.md Two-Column Layout */}
+          <div className="grid lg:grid-cols-12 gap-6 items-start">
+            {/* Profile Sidebar Card */}
+            <aside className="lg:col-span-4 gh-card p-5 space-y-5">
+              <div className="flex items-center gap-4 lg:flex-col lg:items-start">
+                <div className="relative size-20 lg:size-32 rounded-full overflow-hidden border-2 border-[#30363d] bg-[#0d1117] shrink-0">
+                  <img
+                    src="/profile.jpg"
+                    alt="Muhammad Azahrul Ramadhan"
+                    className="size-full object-cover"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <h3 className="text-lg font-bold text-[#f0f6fc]">
+                    Muhammad Azahrul R.
+                  </h3>
+                  <p className="font-mono text-xs text-[#8b949e]">
+                    @azahrulsmavo-design
+                  </p>
+                </div>
+              </div>
+
+              <ul className="space-y-2.5 text-sm text-[#c9d1d9] border-t border-[#21262d] pt-4">
+                <li className="flex items-start gap-2.5">
+                  <Building2 className="size-4 text-[#8b949e] mt-0.5 shrink-0" aria-hidden="true" />
+                  <span>PT Lestari Jaya Raya Logistics</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <MapPin className="size-4 text-[#8b949e] mt-0.5 shrink-0" aria-hidden="true" />
+                  <span>Bogor / Jakarta, Indonesia</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <GraduationCap className="size-4 text-[#8b949e] mt-0.5 shrink-0" aria-hidden="true" />
+                  <span className="tabular-nums">B.Ed. Mathematics · UNY (GPA 3.40)</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <Award className="size-4 text-[#f97316] mt-0.5 shrink-0" aria-hidden="true" />
+                  <span className="tabular-nums">TOEIC 710 · IBM Data Eng Certified</span>
+                </li>
+              </ul>
+            </aside>
+
+            {/* README.md Box */}
+            <div className="lg:col-span-8 space-y-5">
+              <div className="gh-card overflow-hidden">
+                <div className="px-4 py-2.5 bg-[#010409] border-b border-[#30363d] flex items-center justify-between">
+                  <div className="inline-flex items-center gap-2 font-mono text-xs text-[#c9d1d9]">
+                    <FileText className="size-3.5 text-[#8b949e]" aria-hidden="true" />
+                    <span>azahrulsmavo-design / README.md</span>
+                  </div>
+                  <span className="gh-pill-orange font-mono text-[11px]">azahrul.cv</span>
                 </div>
 
-                {/* Profile Image & Bio Container */}
-                <div className="grid md:grid-cols-2 gap-6 md:gap-12 mt-8 md:mt-16 items-start">
-                    {/* Left: Bio Text */}
-                    <motion.div
-                        initial={{ opacity: 0, y: 30 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: false }}
-                        transition={{ duration: 0.6 }}
-                        className="text-base md:text-xl leading-relaxed text-slate-700 font-medium space-y-4 md:space-y-6"
-                    >
-                        <p>
-                            {t.bio1}
-                            <span className="block mt-4">
-                                {t.bio2}
-                            </span>
-                        </p>
-                        <p className="text-slate-500 text-sm md:text-base">
-                            {t.bio3}
-                        </p>
-                    </motion.div>
-
-                    {/* Right: Profile Image */}
-                    <motion.div
-                        initial={{ opacity: 0, scale: 0.9 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        viewport={{ once: false }}
-                        transition={{ duration: 0.6 }}
-                        className="relative w-full aspect-[3/4] md:aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl"
-                    >
-                        <img
-                            src="/profile.jpg"
-                            alt="Muhammad Azahrul Ramadhan"
-                            className="w-full h-full object-cover"
-                        />
-                    </motion.div>
+                <div className="p-5 sm:p-6 space-y-4 text-sm sm:text-base text-[#c9d1d9] leading-relaxed">
+                  <p className="text-[#f0f6fc] font-medium">{t.bio1}</p>
+                  <p>{t.bio2}</p>
+                  <p className="text-[#8b949e]">{t.bio3}</p>
                 </div>
-            </div>
+              </div>
 
-            {/* 3. DETAILS: List Layout */}
-            <div className="space-y-8 md:space-y-16">
-                {t.details.map((item, index) => (
-                    <motion.div
-                        key={item.label}
-                        initial={{ opacity: 0, y: 50 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: false, margin: "-10%" }}
-                        transition={{ duration: 0.6 }}
-                        className="grid md:grid-cols-2 gap-4 md:gap-8 items-start border-t border-slate-200 pt-6 lg:pt-16"
-                    >
-                        {/* Left: Header/Context */}
-                        <div>
-                            <div className="text-2xl md:text-4xl mb-2 md:mb-4 text-blue-600">{item.icon}</div>
-                            <h3 className="text-xs md:text-sm font-bold text-slate-400 tracking-widest uppercase mb-1 md:mb-2">{item.label}</h3>
-                            <div className="text-xl md:text-2xl font-bold text-slate-900">
-                                <ScrambleText text={item.value} delay={0.1} speed="fast" />
-                            </div>
-                        </div>
-
-                        {/* Right: Explanation */}
-                        <div className="text-base md:text-xl text-slate-600 leading-relaxed md:pt-14">
-                            {item.desc}
-                        </div>
-                    </motion.div>
+              {/* 3 Context Cards */}
+              <div className="grid sm:grid-cols-3 gap-4">
+                {t.details.map((item) => (
+                  <div key={item.label} className="gh-card p-4">
+                    <div className="text-[11px] font-mono font-semibold uppercase text-[#fb923c] mb-1.5">
+                      {item.label}
+                    </div>
+                    <h3 className="text-sm font-bold text-[#f0f6fc] mb-1.5">
+                      {item.value}
+                    </h3>
+                    <p className="text-xs text-[#8b949e] leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
                 ))}
+              </div>
             </div>
-
-        </section>
-    );
+          </div>
+        </div>
+      </div>
+    </section>
+  );
 };
 
 export default About;

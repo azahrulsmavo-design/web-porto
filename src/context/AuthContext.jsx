@@ -7,9 +7,11 @@ export const useAuth = () => useContext(AuthContext);
 
 export const AuthProvider = ({ children }) => {
     const [user, setUser] = useState(null);
-    const [loading, setLoading] = useState(true);
+    const [loading, setLoading] = useState(() => Boolean(supabase));
 
     useEffect(() => {
+        if (!supabase) return;
+
         // Check active session
         supabase.auth.getSession().then(({ data: { session } }) => {
             setUser(session?.user ?? null);
@@ -26,6 +28,7 @@ export const AuthProvider = ({ children }) => {
     }, []);
 
     const login = async (email, password) => {
+        if (!supabase) throw new Error('Supabase is not configured.');
         const { data, error } = await supabase.auth.signInWithPassword({
             email,
             password
@@ -35,6 +38,7 @@ export const AuthProvider = ({ children }) => {
     };
 
     const logout = async () => {
+        if (!supabase) return;
         const { error } = await supabase.auth.signOut();
         if (error) throw error;
     };

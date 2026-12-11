@@ -1,57 +1,129 @@
 import React from 'react';
-import { Mail, Linkedin, Github, ExternalLink } from 'lucide-react';
+import { Mail, Linkedin, Github, Phone, ExternalLink, Download } from 'lucide-react';
+import { OrangeCatMark } from './OrangeCatIcon';
+import Button from './Button';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../data/locales';
 
 const Contact = () => {
-    const { language } = useLanguage();
-    const t = translations[language].contact;
+  const { language } = useLanguage();
+  const t = translations[language].contact;
 
-    return (
-        <section id="contact" className="w-full px-5 md:px-6 lg:px-16 py-8 lg:py-20 bg-transparent text-slate-900">
-            <div className="w-full bg-white rounded-lg shadow-lg overflow-hidden grid lg:grid-cols-2">
-                <div className="p-6 md:p-8 lg:p-16">
-                    <h2 className="text-2xl lg:text-4xl font-bold mb-4 md:mb-6 text-slate-900">{t.title}</h2>
-                    <p className="text-slate-600 mb-6 md:mb-10 leading-relaxed text-base md:text-lg">
-                        {t.desc}
-                    </p>
+  const channels = [
+    {
+      label: 'Email',
+      value: 'azahrulsmavo@gmail.com',
+      href: 'mailto:azahrulsmavo@gmail.com',
+      icon: Mail,
+      external: false,
+    },
+    {
+      label: 'GitHub',
+      value: 'github.com/azahrulsmavo-design',
+      href: 'https://github.com/azahrulsmavo-design',
+      icon: Github,
+      external: true,
+    },
+    {
+      label: 'LinkedIn',
+      value: 'in/muhammad-azahrul-ramadhan',
+      href: 'https://www.linkedin.com/in/muhammad-azahrul-ramadhan-9728bb252',
+      icon: Linkedin,
+      external: true,
+    },
+    {
+      label: 'Phone / WhatsApp',
+      value: '+62 895-2271-2095',
+      href: 'tel:+6289522712095',
+      icon: Phone,
+      external: false,
+    },
+  ];
 
-                    <div className="inline-block px-3 py-1.5 md:px-4 md:py-2 bg-green-100 text-green-700 rounded-full text-xs md:text-sm font-semibold tracking-wide">
-                        ● {t.available}
-                    </div>
-                </div>
-
-                <div className="bg-slate-900 text-white p-6 md:p-8 lg:p-16 flex flex-col justify-center">
-                    <h3 className="text-xl md:text-2xl font-bold mb-6 md:mb-8">{t.infoTitle}</h3>
-
-                    <div className="space-y-4 md:space-y-6">
-                        <a href="mailto:azahrulsmavo@gmail.com" className="flex items-center gap-3 md:gap-4 hover:text-blue-300 transition-colors group">
-                            <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-blue-600 transition-colors">
-                                <Mail size={18} className="md:w-5 md:h-5" />
-                            </div>
-                            <span className="text-base md:text-lg">azahrulsmavo@gmail.com</span>
-                        </a>
-
-                        <a href="https://linkedin.com/in/muhammad-azahrul-ramadhan-9728bb252" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 md:gap-4 hover:text-blue-300 transition-colors group">
-                            <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-blue-600 transition-colors">
-                                <Linkedin size={18} className="md:w-5 md:h-5" />
-                            </div>
-                            <span className="text-base md:text-lg">LinkedIn Profile</span>
-                            <ExternalLink size={14} className="opacity-50 md:w-4 md:h-4" />
-                        </a>
-
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 md:gap-4 hover:text-blue-300 transition-colors group">
-                            <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-blue-600 transition-colors">
-                                <Github size={18} className="md:w-5 md:h-5" />
-                            </div>
-                            <span className="text-base md:text-lg">GitHub Profile</span>
-                            <ExternalLink size={14} className="opacity-50 md:w-4 md:h-4" />
-                        </a>
-                    </div>
-                </div>
+  return (
+    <section
+      id="contact"
+      className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24"
+    >
+      <div className="gh-card overflow-hidden grid lg:grid-cols-12">
+        {/* Left Callout */}
+        <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 flex flex-col justify-between gap-6 border-b lg:border-b-0 lg:border-r border-[#30363d]">
+          <div>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#238636]/15 border border-[#238636]/40 text-[#3fb950] text-xs font-mono font-medium mb-6">
+              <span className="size-2 rounded-full bg-[#3fb950]" aria-hidden="true" />
+              <span>{t.available}</span>
             </div>
-        </section>
-    );
+
+            <div className="flex items-center gap-3 mb-4">
+              <OrangeCatMark className="size-10" />
+              <p className="text-xs font-mono font-semibold text-[#fb923c] uppercase">
+                {t.kicker}
+              </p>
+            </div>
+
+            <h2 className="text-2xl sm:text-4xl font-bold text-[#f0f6fc] mb-4">
+              {t.title}
+            </h2>
+            <p className="text-sm sm:text-base text-[#8b949e] leading-relaxed max-w-xl">
+              {t.desc}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-3 pt-2">
+            <Button href="mailto:azahrulsmavo@gmail.com" variant="primary" size="md">
+              <Mail className="size-4" aria-hidden="true" />
+              <span>Email Me</span>
+            </Button>
+            <Button href="/cv.pdf" variant="outline" size="md" target="_blank">
+              <Download className="size-4" aria-hidden="true" />
+              <span>Download CV (PDF)</span>
+            </Button>
+          </div>
+        </div>
+
+        {/* Right Channels */}
+        <div className="lg:col-span-5 bg-[#010409] p-6 sm:p-10 lg:p-12 flex flex-col justify-center">
+          <h3 className="text-xs font-mono font-semibold uppercase text-[#8b949e] mb-5">
+            {t.infoTitle}
+          </h3>
+
+          <ul className="space-y-3">
+            {channels.map((ch) => {
+              const Icon = ch.icon;
+              return (
+                <li key={ch.label}>
+                  <a
+                    href={ch.href}
+                    target={ch.external ? '_blank' : undefined}
+                    rel={ch.external ? 'noopener noreferrer' : undefined}
+                    className="flex items-center justify-between gap-3 p-3.5 rounded-lg bg-[#161b22] border border-[#30363d] hover:border-[#f97316]/60 transition-colors duration-150 group"
+                  >
+                    <div className="flex items-center gap-3 min-w-0">
+                      <div className="size-9 rounded-md bg-[#21262d] border border-[#30363d] flex items-center justify-center text-[#f97316] shrink-0">
+                        <Icon className="size-4" aria-hidden="true" />
+                      </div>
+                      <div className="min-w-0">
+                        <div className="text-[11px] font-mono text-[#8b949e]">{ch.label}</div>
+                        <div className="text-sm font-medium text-[#f0f6fc] truncate group-hover:text-[#fb923c] transition-colors duration-150">
+                          {ch.value}
+                        </div>
+                      </div>
+                    </div>
+                    {ch.external && (
+                      <ExternalLink
+                        className="size-4 text-[#6e7681] group-hover:text-[#f0f6fc] shrink-0"
+                        aria-hidden="true"
+                      />
+                    )}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
 };
 
 export default Contact;
